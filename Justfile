@@ -445,7 +445,7 @@ lint:
         exit 1
     fi
     # Run shellcheck on all Bash scripts
-    find . -iname "*.sh" -type f -exec shfmt --write "{}" ';'
+    find . -iname "*.sh" -type f -exec shellcheck "{}" ';'
 
 # Runs shfmt on all Bash scripts
 format:
